@@ -28,7 +28,7 @@ class MyLogin extends StatelessWidget {
                 style: TextStyle(fontSize: 24, fontWeight: FontWeight.w500),
               ),
 
-              //kolom input 
+              //kolom input
               const SizedBox(height: 20),
               TextField(
                 keyboardType: TextInputType.emailAddress,
@@ -37,11 +37,14 @@ class MyLogin extends StatelessWidget {
                   hintText: "masukkan email anda",
                   prefixIcon: const Icon(Icons.email_outlined),
                   border: OutlineInputBorder(
-                    borderRadius: BorderRadius.circular(10.0)
+                    borderRadius: BorderRadius.circular(10.0),
                   ),
-                  
+                  enabledBorder: OutlineInputBorder(
+                    borderRadius: BorderRadius.circular(12),
+                    borderSide: BorderSide(color: Colors.purple[300]!),
+                  ),
                 ),
-              )
+              ),
             ],
           ),
         ),
