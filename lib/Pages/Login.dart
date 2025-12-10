@@ -41,7 +41,16 @@ class MyLogin extends StatelessWidget {
                   ),
                   enabledBorder: OutlineInputBorder(
                     borderRadius: BorderRadius.circular(12),
-                    borderSide: BorderSide(color: Colors.purple[300]!),
+                    borderSide: BorderSide(
+                      color: const Color.fromARGB(255, 233, 5, 5)!,
+                    ),
+                  ),
+                  focusedBorder: OutlineInputBorder(
+                    borderRadius: BorderRadius.circular(12),
+                    borderSide: BorderSide(
+                      color: const Color.fromARGB(255, 25, 111, 210)!,
+                      width: 2,
+                    ),
                   ),
                 ),
               ),
