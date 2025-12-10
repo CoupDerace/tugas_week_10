@@ -54,6 +54,32 @@ class MyLogin extends StatelessWidget {
                   ),
                 ),
               ),
+
+              const SizedBox(height: 20),
+              TextField(
+                obscureText: true,
+                decoration: InputDecoration(
+                  labelText: "password",
+                  hintText: "masukkan password anda",
+                  prefixIcon: const Icon(Icons.lock_outline),
+                  border: OutlineInputBorder(
+                    borderRadius: BorderRadius.circular(10.0),
+                  ),
+                  enabledBorder: OutlineInputBorder(
+                    borderRadius: BorderRadius.circular(12),
+                    borderSide: BorderSide(
+                      color: const Color.fromARGB(255, 233, 5, 5)!,
+                    ),
+                  ),
+                  focusedBorder: OutlineInputBorder(
+                    borderRadius: BorderRadius.circular(12),
+                    borderSide: BorderSide(
+                      color: const Color.fromARGB(255, 25, 111, 210)!,
+                      width: 2,
+                    ),
+                  ),
+                ),
+              ),
             ],
           ),
         ),
