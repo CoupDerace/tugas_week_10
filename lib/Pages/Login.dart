@@ -27,6 +27,21 @@ class MyLogin extends StatelessWidget {
                 "Welcome to Mobile",
                 style: TextStyle(fontSize: 24, fontWeight: FontWeight.w500),
               ),
+
+              //kolom input 
+              const SizedBox(height: 20),
+              TextField(
+                keyboardType: TextInputType.emailAddress,
+                decoration: InputDecoration(
+                  labelText: "email",
+                  hintText: "masukkan email anda",
+                  prefixIcon: const Icon(Icons.email_outlined),
+                  border: OutlineInputBorder(
+                    borderRadius: BorderRadius.circular(10.0)
+                  ),
+                  
+                ),
+              )
             ],
           ),
         ),
