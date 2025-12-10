@@ -13,7 +13,7 @@ class MyLogin extends StatelessWidget {
         child: SingleChildScrollView(
           padding: const EdgeInsets.all(16.0),
           child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
+            crossAxisAlignment: CrossAxisAlignment.center,
             children: [
               const SizedBox(height: 20),
               const Text(
@@ -23,6 +23,15 @@ class MyLogin extends StatelessWidget {
                   fontWeight: FontWeight.bold,
                 ),
               ),
+
+              const SizedBox(height: 40),
+              const Text(
+                "Welcome to Mobile",
+                style: TextStyle(
+                  fontSize: 24,
+                  fontWeight: FontWeight.w500,
+                ),  
+              )
             ],
           ),
         )
