@@ -80,6 +80,20 @@ class MyLogin extends StatelessWidget {
                   ),
                 ),
               ),
+
+             // menambahkan tombol lupa password
+              const SizedBox(height: 30),
+              Align(
+                alignment: Alignment.centerRight,
+                child: Text(
+                  "Lupa Password?",
+                  style: TextStyle(
+                    color: const Color.fromARGB(255, 255, 0, 0),
+                    decoration: TextDecoration.underline,
+                  ),
+                ),
+              )
+
             ],
           ),
         ),
