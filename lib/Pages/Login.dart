@@ -81,7 +81,7 @@ class MyLogin extends StatelessWidget {
                 ),
               ),
 
-             // menambahkan tombol lupa password
+              // menambahkan tombol lupa password
               const SizedBox(height: 30),
               Align(
                 alignment: Alignment.centerRight,
@@ -92,8 +92,32 @@ class MyLogin extends StatelessWidget {
                     decoration: TextDecoration.underline,
                   ),
                 ),
-              )
+              ),
 
+              const SizedBox(height: 30),
+              Container(
+                margin: const EdgeInsets.symmetric(horizontal: 30),
+                child: SizedBox(
+                  width: double.infinity,
+                  height: 50,
+                  child: ElevatedButton(
+                    onPressed: () {},
+                    style: ElevatedButton.styleFrom(
+                      backgroundColor: const Color.fromARGB(255, 255, 255, 255),
+                      shape: RoundedRectangleBorder(
+                        borderRadius: BorderRadius.circular(12),
+                      ),
+                    ),
+                    child: const Text(
+                      "Login",
+                      style: TextStyle(
+                        fontSize: 18,
+                        fontWeight: FontWeight.bold,
+                      ),
+                    ),
+                  ),
+                ),
+              ),
             ],
           ),
         ),
