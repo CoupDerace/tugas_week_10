@@ -118,6 +118,54 @@ class MyLogin extends StatelessWidget {
                   ),
                 ),
               ),
+
+              //garis antara button
+              const SizedBox(height: 20),
+              Row(
+                children: [
+                  Expanded(child: Divider(color: Colors.black26)),
+                  Padding(
+                    padding: const EdgeInsets.symmetric(horizontal: 10.0),
+                    child: Text(
+                      "atau lanjutkan dengan",
+                      style: TextStyle(color: Colors.black45),
+                    ),
+                  ),
+                  Expanded(child: Divider(color: Colors.black26)),
+                ],
+              ),
+
+              const SizedBox(height: 20),
+              Container(
+                margin: const EdgeInsets.symmetric(horizontal: 30),
+                child: SizedBox(
+                  width: double.infinity,
+                  height: 50,
+                  child: OutlinedButton.icon(
+                    onPressed: () {},
+                    icon: const Icon(
+                      Icons.g_mobiledata,
+                      color: Colors.red,
+                      size: 30,
+                    ),
+                    label: const Text(
+                      "Masuk dengan Google",
+                      style: TextStyle(
+                        fontSize: 18,
+                        fontWeight: FontWeight.bold,
+                        color: Colors.black54,
+                      ),
+                    ),
+                    style: OutlinedButton.styleFrom(
+                      side: BorderSide(color: Colors.black26),
+                      shape: RoundedRectangleBorder(
+                        borderRadius: BorderRadius.circular(12),
+                      ),
+                      backgroundColor: Colors.white,
+                    ),
+                  ),
+                ),
+              ),
             ],
           ),
         ),
